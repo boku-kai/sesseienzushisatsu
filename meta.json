@@ -1,0 +1,79 @@
+{
+ "id": "w235",
+ "repo": "sesseienzushisatsu",
+ "repository": "https://github.com/boku-kai/sesseienzushisatsu",
+ "title": "拙政園図詩冊",
+ "writer": "文徴明",
+ "script": "",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E-%E6%96%87%E5%BE%B5%E6%98%8E_%E6%8B%99%E6%94%BF%E5%9C%92%E5%9C%96%E8%A9%A9_%E5%86%8A-Garden_of_the_Inept_Administrator_MET_DP235627.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/6/60/%E6%98%8E-%E6%96%87%E5%BE%B5%E6%98%8E_%E6%8B%99%E6%94%BF%E5%9C%92%E5%9C%96%E8%A9%A9_%E5%86%8A-Garden_of_the_Inept_Administrator_MET_DP235627.jpg",
+   "width": 1953,
+   "height": 1729,
+   "license": "CC0",
+   "artist": "Wen Zhengming",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Album; Paintings",
+   "date": "dated 1551"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E-%E6%96%87%E5%BE%B5%E6%98%8E_%E6%8B%99%E6%94%BF%E5%9C%92%E5%9C%96%E8%A9%A9_%E5%86%8A-Garden_of_the_Inept_Administrator_MET_DP235625.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/%E6%98%8E-%E6%96%87%E5%BE%B5%E6%98%8E_%E6%8B%99%E6%94%BF%E5%9C%92%E5%9C%96%E8%A9%A9_%E5%86%8A-Garden_of_the_Inept_Administrator_MET_DP235625.jpg",
+   "width": 1953,
+   "height": 1716,
+   "license": "CC0",
+   "artist": "Wen Zhengming",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Album; Paintings",
+   "date": "dated 1551"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w235",
+   "title": "拙政園図詩冊 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%98%8E-%E6%96%87%E5%BE%B5%E6%98%8E_%E6%8B%99%E6%94%BF%E5%9C%92%E5%9C%96%E8%A9%A9_%E5%86%8A-Garden_of_the_Inept_Administrator_MET_DP235627.jpg",
+   "credit": "Wikimedia Commons 「明-文徵明 拙政園圖詩 冊-Garden of the Inept Administrator MET DP235627.jpg」 Wen Zhengming / CC0、「明-文徵明 拙政園圖詩 冊-Garden of the Inept Administrator MET DP235625.jpg」 Wen Zhengming / CC0",
+   "frames": [
+    {
+     "file": "books/cm-w235/images/001.jpg",
+     "thumb": "books/cm-w235/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1953,
+     "height": 1729,
+     "rect": [
+      235,
+      140,
+      1483,
+      1445
+     ]
+    },
+    {
+     "file": "books/cm-w235/images/002.jpg",
+     "thumb": "books/cm-w235/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 1953,
+     "height": 1716,
+     "rect": [
+      235,
+      145,
+      1470,
+      1425
+     ]
+    }
+   ]
+  }
+ ]
+}
